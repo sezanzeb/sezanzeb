@@ -1,4 +1,9 @@
-AI pictures, music, books, etc. are not art, they are spam.
+AI pictures, music, books, etc. are not art.
+Taking peoples work without compensation or consent, to create and
+sell a product, is theft. AI generated content is incredibly
+disrespectful.
+
+Tax the rich.
 
 If you need to contact me, for whatever reason: kbh6fpwuk@mozmail.com
 
